@@ -1,0 +1,6 @@
+{
+  "name": "الثابت للتسويق العقاري",
+  "description": "منصة عقارية سعودية مرخصة للتسويق والوساطة العقارية في الرياض، أحياء الرمال والبيان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
